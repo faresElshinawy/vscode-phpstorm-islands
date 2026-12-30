@@ -1,0 +1,97 @@
+/* PhpStorm look for VS Code. Change these values to taste. */
+.monaco-workbench {
+  --ps-initials: "ML";       /* letters in the project badge */
+  --ps-badge: #9e624b;       /* badge color */
+  --ps-glow: #46382e;        /* glow color on the top bar */
+  --ps-frame: #26282c;       /* gray around the panels */
+  --ps-bottom: #e07a3f;      /* glow color on the bottom bar */
+}
+
+/* Fading glow on the top bar */
+.monaco-workbench .part.titlebar {
+  background: linear-gradient(90deg, #27292c 0, var(--ps-glow) 100px, var(--ps-frame) 660px) !important;
+}
+.monaco-workbench .part.activitybar {
+  background: linear-gradient(180deg, #27292c 0, var(--ps-frame) 260px) !important;
+}
+
+/* Project and branch on the left, without the search box */
+.monaco-workbench .part.titlebar .titlebar-left { flex: 0 0 72px !important; width: 72px !important; }
+.monaco-workbench .part.titlebar .titlebar-center {
+  flex: 1 1 auto !important; width: auto !important; max-width: none !important;
+  margin: 0 !important; justify-content: flex-start !important;
+}
+.monaco-workbench .part.titlebar .titlebar-center .window-title { margin: 0 !important; width: auto !important; }
+.monaco-workbench .part.titlebar .titlebar-right { flex: 0 0 auto !important; width: auto !important; }
+.monaco-workbench .part.titlebar .command-center .codicon-arrow-left,
+.monaco-workbench .part.titlebar .command-center .codicon-arrow-right,
+.monaco-workbench .part.titlebar .command-center .search-icon { display: none !important; }
+.monaco-workbench .part.titlebar .command-center .action-item:has(> .codicon-arrow-left),
+.monaco-workbench .part.titlebar .command-center .action-item:has(> .codicon-arrow-right) { display: none !important; }
+.monaco-workbench .part.titlebar .command-center .command-center-center {
+  width: auto !important; max-width: none !important; margin: 0 !important;
+  border: 0 !important; background: transparent !important; justify-content: flex-start !important;
+}
+.monaco-workbench .part.titlebar .command-center .command-center-center:hover { background: #ffffff14 !important; }
+.monaco-workbench .part.titlebar .command-center .command-center-center::before {
+  content: var(--ps-initials); flex: none; margin: 0 8px 0 2px; padding: 0 3px;
+  height: 18px; line-height: 18px; border-radius: 4px;
+  background: var(--ps-badge); color: #ffd9c9; font-size: 11px; font-weight: 600;
+}
+
+/* Hamburger menu next to the app logo */
+.monaco-workbench .part.activitybar .menubar.compact {
+  position: fixed !important; top: 3px; left: 38px; width: 28px !important; height: 28px !important;
+  z-index: 3000; -webkit-app-region: no-drag;
+}
+
+/* Terminal, Problems and the other bottom icons on the left bar */
+.monaco-workbench .part.panel.bottom > .title .composite-bar-container {
+  position: fixed !important; left: 8px; bottom: 100px; width: 28px !important; height: auto !important; z-index: 20;
+}
+.monaco-workbench .part.panel.bottom > .title .composite-bar-container .composite-bar,
+.monaco-workbench .part.panel.bottom > .title .composite-bar-container .monaco-action-bar { width: 28px !important; height: auto !important; }
+.monaco-workbench .part.panel.bottom > .title .composite-bar-container .actions-container {
+  flex-direction: column !important; width: 28px !important; height: auto !important; gap: 2px;
+}
+.monaco-workbench .part.panel.bottom > .title .composite-bar-container .action-item {
+  width: 28px !important; min-width: 0 !important; max-width: 28px !important; height: 28px !important;
+  padding: 0 !important; margin: 0 !important; box-sizing: border-box !important;
+  display: flex !important; align-items: center; justify-content: center; border-radius: 6px;
+}
+.monaco-workbench .part.panel.bottom > .title .composite-bar-container .action-item.checked { background: #ffffff1c !important; }
+.monaco-workbench .part.panel.bottom > .title .composite-bar-container .action-label {
+  width: 16px !important; min-width: 0 !important; margin: 0 !important; padding: 0 !important;
+}
+.monaco-workbench .part.panel.bottom > .title .composite-bar-container .active-item-indicator,
+.monaco-workbench .part.panel.bottom > .title .composite-bar-container .tab-divider { display: none !important; }
+
+/* Name of the open bottom panel */
+.monaco-workbench .part.panel.bottom > .title::before {
+  align-self: center; padding-left: 12px; white-space: nowrap; font-size: 13px; font-weight: 600; color: #dfe1e5; content: "";
+}
+.monaco-workbench .part.panel.bottom > .title:has(.checked > .codicon-terminal-view-icon)::before { content: "Terminal"; }
+.monaco-workbench .part.panel.bottom > .title:has(.checked > .codicon-markers-view-icon)::before { content: "Problems"; }
+.monaco-workbench .part.panel.bottom > .title:has(.checked > .codicon-output-view-icon)::before { content: "Output"; }
+.monaco-workbench .part.panel.bottom > .title:has(.checked > .codicon-debug-console-view-icon)::before { content: "Debug Console"; }
+.monaco-workbench .part.panel.bottom > .title:has(.checked > .codicon-ports-view-icon)::before { content: "Ports"; }
+
+/* Line the full-width bottom panel up with the file list */
+.monaco-workbench .part.panel.bottom { margin-left: 0 !important; width: calc(100% - 4px) !important; }
+
+/* Bottom bar: the top glow mirrored, fading from the right */
+.monaco-workbench .part.statusbar {
+  background: linear-gradient(270deg,
+    color-mix(in srgb, var(--ps-bottom) 10%, var(--ps-frame)) 0,
+    color-mix(in srgb, var(--ps-bottom) 22%, var(--ps-frame)) 140px,
+    var(--ps-frame) 900px) !important;
+  box-shadow: none !important; border: 0 !important;
+}
+.monaco-workbench .part.statusbar::after { display: none !important; }
+.monaco-workbench .part.statusbar .statusbar-item,
+.monaco-workbench .part.statusbar .statusbar-item a,
+.monaco-workbench .part.statusbar .statusbar-item .codicon { color: #b4b8bf !important; }
+.monaco-workbench .part.statusbar .statusbar-item { font-size: 12px; }
+.monaco-workbench .part.statusbar .statusbar-item:hover a,
+.monaco-workbench .part.statusbar .statusbar-item:hover .codicon { color: #ffffff !important; }
+.monaco-workbench .part.statusbar .statusbar-item:is(.error-kind, .warning-kind, .remote-kind) { background: transparent !important; }

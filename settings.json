@@ -1,0 +1,119 @@
+{
+  // Style file. Replace YOUR-NAME with your Windows user folder (write a space as %20)
+  "vscode_custom_css.imports": ["file:///C:/Users/YOUR-NAME/phpstorm.css"],
+
+  // Theme and icons (install the extensions first)
+  "workbench.colorTheme": "PhpStorm Dark Islands",
+  "workbench.iconTheme": "jetbrains-file-icon-theme-auto",
+  "workbench.productIconTheme": "jetbrains-product-icon-theme",
+
+  // Terminal
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "terminal.integrated.gpuAcceleration": "off",
+  "terminal.integrated.fontFamily": "'JetBrains Mono', Consolas, monospace",
+  "terminal.integrated.fontSize": 13,
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.cursorWidth": 2,
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.smoothScrolling": true,
+
+  // Window: menu, project search box and layout buttons in one bar
+  "window.titleBarStyle": "custom",
+  "window.menuStyle": "custom",
+  "window.menuBarVisibility": "compact",
+  "window.commandCenter": true,
+  "chat.agentsControl.enabled": false,
+  "workbench.layoutControl.enabled": true,
+  "window.title": "${rootName}${separator}${activeRepositoryBranchName}",
+  "window.zoomLevel": 0.5,
+
+  // Rounded "islands" ("compact" density removes them)
+  "workbench.experimental.modernUI": true,
+  "window.density.layout": "default",
+  "workbench.sizeCustomizations": {"panels.spacing": 4}, // gap between panels: 0 to 16
+
+  // Tool window stripe and project tree
+  "workbench.activityBar.compact": true,
+  "workbench.activityBar.location": "default",
+  "workbench.sideBar.location": "left",
+  "workbench.startupEditor": "none",
+  "workbench.tree.indent": 14,
+  "workbench.tree.renderIndentGuides": "none",
+  "workbench.list.smoothScrolling": true,
+  "explorer.compactFolders": false,
+
+  // Editor tabs
+  "workbench.editor.showTabs": "multiple",
+  "workbench.editor.tabSizing": "fit",
+  "workbench.editor.pinnedTabSizing": "compact",
+  "workbench.editor.tabActionLocation": "right",
+  "workbench.editor.tabActionReserveSpace": false,
+  "workbench.editor.editorActionsLocation": "default",
+
+  // Bottom tool window
+  "workbench.panel.defaultLocation": "bottom",
+  "workbench.panel.showLabels": false, // icons instead of words; true = words
+  "terminal.integrated.tabs.enabled": false, // terminals move from the side list to a dropdown
+  "terminal.integrated.lineHeight": 1.2,
+  "terminal.integrated.initialHint": false,
+
+  // Editor typography
+  "editor.fontFamily": "'JetBrains Mono', Consolas, monospace",
+  "editor.fontSize": 14,
+  "editor.fontWeight": "400",
+  "editor.fontLigatures": true,
+  "editor.lineHeight": 22,
+  "editor.letterSpacing": 0,
+
+  // Editor behavior
+  "editor.minimap.enabled": false,
+  "editor.stickyScroll.enabled": true,
+  "editor.renderLineHighlight": "all",
+  "editor.cursorStyle": "line",
+  "editor.cursorBlinking": "blink",
+  "editor.cursorWidth": 2,
+  "editor.smoothScrolling": true,
+  "editor.scrollBeyondLastLine": false,
+  "editor.padding.top": 8,
+  "editor.padding.bottom": 8,
+  "editor.guides.indentation": true,
+  "editor.guides.bracketPairs": false,
+  "editor.bracketPairColorization.enabled": false,
+  "editor.renderWhitespace": "selection",
+  "breadcrumbs.enabled": false,
+
+  // Search box and terminal colors
+  "workbench.colorCustomizations": {
+    // Gray frame like PhpStorm Islands
+    "titleBar.activeBackground": "#26282c",
+    "activityBar.background": "#26282c",
+    "titleBar.inactiveBackground": "#26282c",
+    "titleBar.activeForeground": "#dfe1e5",
+    "titleBar.border": "#00000000",
+    "commandCenter.background": "#ffffff14",
+    "commandCenter.border": "#ffffff1f",
+    "commandCenter.foreground": "#dfe1e5",
+    "commandCenter.activeBackground": "#ffffff24",
+    "commandCenter.inactiveBorder": "#ffffff14",
+    "panelTitle.activeBorder": "#3574f0",
+    "terminal.foreground": "#bcbec4",
+    "terminalCursor.foreground": "#ced0d6",
+    "terminal.selectionBackground": "#214283",
+    "terminal.ansiBlack": "#2b2d30",
+    "terminal.ansiRed": "#f75464",
+    "terminal.ansiGreen": "#6aab73",
+    "terminal.ansiYellow": "#d5b778",
+    "terminal.ansiBlue": "#56a8f5",
+    "terminal.ansiMagenta": "#c77dbb",
+    "terminal.ansiCyan": "#2aacb8",
+    "terminal.ansiWhite": "#bcbec4",
+    "terminal.ansiBrightBlack": "#6f737a",
+    "terminal.ansiBrightRed": "#ff7a85",
+    "terminal.ansiBrightGreen": "#89ca92",
+    "terminal.ansiBrightYellow": "#e8cf9a",
+    "terminal.ansiBrightBlue": "#7cc0ff",
+    "terminal.ansiBrightMagenta": "#dc9fd2",
+    "terminal.ansiBrightCyan": "#5cc8d1",
+    "terminal.ansiBrightWhite": "#ffffff"
+  }
+}
